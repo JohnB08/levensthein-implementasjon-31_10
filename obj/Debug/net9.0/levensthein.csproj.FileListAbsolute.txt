@@ -1,0 +1,14 @@
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\bin\Debug\net9.0\levensthein.exe
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\bin\Debug\net9.0\levensthein.deps.json
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\bin\Debug\net9.0\levensthein.runtimeconfig.json
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\bin\Debug\net9.0\levensthein.dll
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\bin\Debug\net9.0\levensthein.pdb
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.AssemblyInfoInputs.cache
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.AssemblyInfo.cs
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.csproj.CoreCompileInputs.cache
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.dll
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\refint\levensthein.dll
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.pdb
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\levensthein.genruntimeconfig.cache
+C:\Users\searc\Documents\C#_Intermediate_oktober\levensthein\obj\Debug\net9.0\ref\levensthein.dll
